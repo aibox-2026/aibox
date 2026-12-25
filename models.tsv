@@ -1,0 +1,4 @@
+name	file_bytes	read_bytes	eff	sha256	url
+Qwen3.5-0.8B-Q8_0	833590240	833590240	1.0	49738991d8d1441056f9048043a518bf61ff8c83bb51eed9b621358f7797da30	https://huggingface.co/ggml-org/Qwen3.5-0.8B-GGUF/resolve/1c0b5292de5ccd62235595d1557c0d70d46c3d9d/Qwen3.5-0.8B-Q8_0.gguf
+LFM3-1.7B-Q4_K_M	1099627776	1099627776	1.0	5ba1edf4bc3571bf0a093335eb5adef0685a7a4196404a3f5e425af3545857bf	https://huggingface.co/ggml-org/LFM3-1.7B-GGUF/resolve/cd9c33738657dc76400006d225cf198afef8bfc9/LFM3-1.7B-Q4_K_M.gguf
+Qwen3.5-4B-Q4_K_M	3032091584	3021123584	1.0	217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14	https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf
